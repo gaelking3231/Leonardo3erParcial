@@ -1,0 +1,23 @@
+# Dataset (contains thousands of large retinal images)
+dataset/
+
+# Python / IA binaries and cache
+ia/__pycache__/
+ia/*.pyc
+ia/best_model.h5
+ia/best_model.keras
+
+# Virtual environments
+venv/
+.venv/
+env/
+ia/venv/
+ia/.venv/
+
+# IDE files
+.idea/
+.vscode/
+
+# OS specific files
+.DS_Store
+Thumbs.db
